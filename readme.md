@@ -1,8 +1,8 @@
 # News for CAPT
 
-🚀 2026.8: We have recently released CAPT, a continuous autoregressive Transformer that enables cross-dataset and cross-species transfer for calcium trace
+🚀 2026.8: We have recently released CAPT, a continuous autoregressive Transformer that enables cross-dataset and cross-species transfer for calcium trace.
 
-# CAPT Continuous Model Hydra Pipeline
+# CAPT with Hydra Pipeline
 
 This repository reorganizes the continuous multi-session forecasting and decoding code into a Hydra-based project. It provides four explicit stages:
 
@@ -11,7 +11,6 @@ This repository reorganizes the continuous multi-session forecasting and decodin
 3. `decode_training`: behavior decoding head training on held-in sessions, using a frozen forecasting backbone.
 4. `decode_finetune`: behavior decoding head fine-tuning on held-out sessions, initialized from the held-in decoding head.
 
-The old monolithic scripts are not kept as `legacy` files. Their logic has been split into modules under `src/capt_hydra/`.
 
 ## 1. Installation
 
