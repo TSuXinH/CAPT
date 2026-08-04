@@ -1,3 +1,7 @@
+# News for CAPT
+
+🚀 2026.8: We have recently released CAPT, a continuous autoregressive Transformer that enables cross-dataset and cross-species transfer for calcium trace
+
 # CAPT Continuous Model Hydra Pipeline
 
 This repository reorganizes the continuous multi-session forecasting and decoding code into a Hydra-based project. It provides four explicit stages:
@@ -306,4 +310,17 @@ python -m capt_hydra.run_stage stage=pretrain \
   stage.args.eval_every=1 \
   stage.args.num_workers=0 \
   stage.args.compile_model=0
+```
+
+## 📚 Citation
+
+⭐ If you find **CAPT** useful for your research, please consider giving this repository a star and citing our paper:
+
+```bibtex
+@article{xu2026capt,
+  title={CAPT: A Multi-task Continuous Autoregressive Transformer enabling Cross-dataset and Cross-species Transfer for Calcium Population Dynamics},
+  author={Xu, Xinhong and Zhang, Yimeng and Zhang, Yuanlong},
+  journal={arXiv preprint arXiv:2607.23258},
+  year={2026}
+}
 ```
