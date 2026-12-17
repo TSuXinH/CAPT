@@ -1,5 +1,7 @@
 # News for CAPT
 
+🎉 2026.12: CAPT has been accepted at ICLR2027!
+
 🚀 2026.8: We have recently released CAPT, a continuous autoregressive Transformer that enables cross-dataset and cross-species transfer for calcium trace.
 
 # CAPT with Hydra Pipeline
